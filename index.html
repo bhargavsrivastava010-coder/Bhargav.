@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Calculator {
+            font-size: 150%;
+            color: rgb(175, 165, 165);
+            border: 5px double rgb(163, 148, 148);
+            margin-right: 15%;
+            border-radius: 50px;
+            background-color: black;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            
+        }
+        .a button{
+            padding: 10px;
+            font-size: 20px;
+            width: 20%;
+        }
+        .a {
+            margin-left: 12%;
+            margin-bottom: -20px;
+        }
+        
+        
+        .b button{
+            padding: 10px;
+            font-size: 20px;
+            width: 20%;
+        }
+         .b {
+            margin-bottom: -20px;
+            margin-left: 12%;}
+
+        .c button {
+            padding: 10px;
+            font-size: 20px;
+            width: 20%;
+        }
+        .c {
+            margin-left: 12%;
+            margin-bottom: -20px;}
+
+        .d button {
+            padding: 10px;
+            font-size: 20px;
+            width: 20%;
+        }
+        .d {
+            margin-left: 12%; 
+            margin-bottom: -20px;}
+       
+       .e button {
+            padding: 10px;
+            font-size: 20px;
+            width: 20%;
+        }
+        .e {
+            margin-left: 12%;}
+        
+       #equale{
+            background-color: rgb(255, 142, 12);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+       #ac{
+            background-color: rgb(194, 187, 178);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #addsub{
+            background-color: rgb(194, 187, 178);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #percantage{
+            background-color: rgb(194, 187, 178);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #division{
+            background-color: rgb(255, 142, 12);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #seven{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+         #eight{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+         #nine{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+         #into{
+            background-color: rgb(255, 142, 12);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+         #four{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #five{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #six{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #sub{
+            background-color: rgb(255, 142, 12);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #one{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #two{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #three{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #add{
+            background-color: rgb(255, 142, 12);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+        #dubalzero{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+       #zero{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+       #Decimal{
+            background-color: rgb(95, 92, 89);
+            border: 1px solid rgb(8, 8, 7);
+            border-radius: 50%;
+            height: 60px;
+            color: aliceblue;
+            width: 60px;
+       }
+
+        .inp input{
+            width: 90%;
+            margin-left: 15px;
+            height: 70px;
+            margin-bottom: 25px;
+            border: 3px solid black;
+            border-radius: 20px;
+       }
+        @media (min-width: 720px) {
+      .Calculator {
+        margin-left: 15%;
+        margin-right: 60%;
+      }
+      
+    }
+        
+    </style>
+</head>
+<body>
+    <br>
+    <div class="Calculator"><br><center>Calculator</center>
+    <p id="Calculator1"></p>
+    <div class="inp"><input type="number" ></div>
+    <div class="a"><button id="ac">AC</button> <button id="addsub">+/-</button> <button id="percantage">%</button> <button id="division">÷</button></div><br>
+    <div class="b"><button id="seven">7</button> <button id="eight">8</button> <button id="nine">9</button> <button id="into">x</button></div> <br>
+    <div class="c"><button id="four">4</button> <button id="five">5</button> <button id="six">6</button> <button id="sub">-</button> </div><br>
+    <div class="d"><button id="one">1</button> <button id="two">2</button> <button id="three">3</button> <button id="add">+</button></div><br>
+    <div class="e"><button id="dubalzero">00</button> <button id="zero">0</button> <button id="Decimal">.</button> <button id="equale">=</button>
+    </div><br>
+</div>
+
+</body>
+</html>
